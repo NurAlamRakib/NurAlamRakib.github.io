@@ -1,0 +1,5 @@
+model,dataset,n,nll_imp,ece_imp,ece_worse,nll_imp_ece_worse,nll_worse_ece_imp,both_imp,both_worse,brier_imp
+linear,breast,70,41,29,41,14,2,27,27,41
+linear,digits,70,59,57,13,6,4,53,7,55
+linear,synthetic,70,43,32,38,15,4,28,23,25
+linear,ALL,210,143,118,92,35,10,108,57,121

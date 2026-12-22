@@ -1,0 +1,19 @@
+{
+  "mlp": {
+    "n_rows": 280,
+    "datasets": [
+      "synthetic",
+      "breast",
+      "digits",
+      "mnist"
+    ]
+  },
+  "linear": {
+    "n_rows": 240,
+    "datasets": [
+      "synthetic",
+      "breast",
+      "digits"
+    ]
+  }
+}
