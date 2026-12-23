@@ -3,7 +3,7 @@
 **Author:** Nur Alam Rakib  
 **Affiliation:** Department of Computer Science and Technology, Nanjing University of Information Science and Technology, Nanjing 210044, China  
 **Contact:** nuralamrakib39@gmail.com  
-**Status:** Submitted to *Neurocomputing* (Elsevier) on 22 December 2026 — under editorial review (not yet accepted). The public PDF below is the preprint version.
+**Status:** Working paper / preprint (2026). Submitted to *Neurocomputing* (Elsevier) on 22 December 2026; not accepted after editorial review (decision: 23 December 2026, manuscript NEUCOM-D-26-30788). The public PDF below is the preprint version.
 
 📄 **[Read the paper (PDF)](../../assets/papers/weight-decay-calibration-2026.pdf)**
 
@@ -59,4 +59,4 @@ python extra_stats.py
 
 If you use or discuss this work, please cite:
 
-> N. A. Rakib, "Shrinking or Softening? Metric-Dependent Calibration Effects of Weight Decay and Temperature Scaling in Neural Classifiers," manuscript submitted to *Neurocomputing*, 2026.
+> N. A. Rakib, "Shrinking or Softening? Metric-Dependent Calibration Effects of Weight Decay and Temperature Scaling in Neural Classifiers," working paper, 2026.
